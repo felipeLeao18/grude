@@ -1,0 +1,75 @@
+# solo 2, level 4: Tunel baixo (one person, TROCA between the two)
+# char 1 walks the low tunnel to its end and drops down the hole there, on to the corner
+15 p0 troca tap
+20 p0 right 1
+# (it keeps walking: the lower tunnel, the chamber, into the corner under the chimney)
+400 p0 right 0
+# char 0 the same, stopping short of char 1
+405 p0 troca tap
+410 p0 right 1
+
+786 p0 right 0
+# char 0 hops onto char 1 in the corner; the tower climbs the chimney rung by rung
+793 p0 jump 1
+799 p0 right 1
+805 p0 right 0
+813 p0 jump 0
+825 p0 right 1
+838 p0 right 0
+843 p0 jump 1
+865 p0 jump 0
+883 p0 jump 1
+905 p0 jump 0
+923 p0 jump 1
+945 p0 jump 0
+963 p0 jump 1
+985 p0 jump 0
+1003 p0 jump 1
+1025 p0 jump 0
+1043 p0 jump 1
+1065 p0 jump 0
+1083 p0 jump 1
+1105 p0 jump 0
+1123 p0 jump 1
+1145 p0 jump 0
+# top: SOLTAR, switch to char 1 and walk into the low tunnel, on to the next corner
+1183 p0 soltar 1
+1195 p0 soltar 0
+1197 p0 troca tap
+1200 p0 right 1
+1330 p0 right 0
+1335 p0 troca tap
+1340 p0 right 1
+1442 p0 right 0
+# char 0 hops onto char 1 again: chimney 2
+1449 p0 jump 1
+1455 p0 right 1
+1461 p0 right 0
+1469 p0 jump 0
+1481 p0 right 1
+1494 p0 right 0
+1499 p0 jump 1
+1521 p0 jump 0
+1539 p0 jump 1
+1561 p0 jump 0
+1579 p0 jump 1
+1601 p0 jump 0
+1619 p0 jump 1
+1641 p0 jump 0
+1659 p0 jump 1
+1681 p0 jump 0
+1699 p0 jump 1
+1721 p0 jump 0
+1739 p0 jump 1
+1761 p0 jump 0
+1779 p0 jump 1
+1801 p0 jump 0
+# top: SOLTAR, char 1 into the last tunnel, then char 0, to the exit
+1839 p0 soltar 1
+1851 p0 soltar 0
+1853 p0 troca tap
+1856 p0 right 1
+1919 p0 right 0
+1924 p0 troca tap
+1929 p0 right 1
+2219 quit

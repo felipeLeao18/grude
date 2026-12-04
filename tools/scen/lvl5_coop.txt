@@ -1,0 +1,54 @@
+# coop 2, level 5: Hora certa
+# p1 hops onto p0: tower. Walk to the wall, jump and pop on the rise
+10 p1 left 1
+10 p1 jump 1
+24 p1 left 0
+30 p1 jump 0
+40 p0 right 1
+40 p1 right 1
+140 p0 jump 1
+140 p1 jump 1
+143 p0 soltar 1
+143 p1 soltar 1
+155 p0 soltar 0
+155 p1 soltar 0
+200 p0 jump 0
+200 p1 jump 0
+212 p1 right 0
+# p1 holds plate a: the trapdoor drops p0, who climbs back up
+240 p0 right 1
+330 p0 jump 1
+346 p0 jump 0
+365 p0 jump 1
+381 p0 jump 0
+395 p0 jump 1
+411 p0 jump 0
+415 p0 right 0
+420 p0 left 1
+485 p0 left 0
+# the pair runs glued, jumps at the very edge and pops on the rise
+490 p0 right 1
+490 p1 right 1
+701 p0 jump 1
+701 p1 jump 1
+704 p0 soltar 1
+704 p1 soltar 1
+716 p0 soltar 0
+716 p1 soltar 0
+711 p1 right 0
+760 p0 jump 0
+760 p1 jump 0
+# p0 lands on plate d: trapdoor D drops p1 into the corridor below
+745 p0 right 0
+770 p1 left 1
+830 p1 left 0
+# p1 runs the corridor and climbs the ledges; p0 walks off to the exit
+840 p1 right 1
+1060 p1 jump 1
+1076 p1 jump 0
+1090 p1 jump 1
+1106 p1 jump 0
+1120 p1 jump 1
+1136 p1 jump 0
+870 p0 right 1
+1400 quit

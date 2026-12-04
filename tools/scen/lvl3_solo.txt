@@ -1,0 +1,17 @@
+# solo 2, level 3: Peso do time (one person, TROCA between the two)
+# char 1 hops onto the one-tile plate by door A (1/2)
+15 p0 troca tap
+20 p0 right 1
+130 p0 jump 1
+150 p0 jump 0
+160 p0 right 0
+# char 0 walks up and jumps into char 1's side: stuck, 2/2, door A opens
+170 p0 troca tap
+175 p0 right 1
+300 p0 jump 1
+315 p0 jump 0
+# the row walks to the edge of the pit and jumps: char 1 lands on the pillar's plate
+437 p0 jump 1
+457 p0 jump 0
+557 p0 right 0
+700 quit

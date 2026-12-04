@@ -1,0 +1,39 @@
+# AFK check (coop 3, not a win run): pink and cyan make a tower and keep
+# moving; yellow (J3) only jumps the low sweep and never walks. CORTE must
+# aim at yellow, not at the bigger clump: nobody can park and wait. Expect "corte mira x=348".
+40 p0 jump 1
+52 p0 right 1
+66 p0 right 0
+80 p0 jump 0
+90 p0 left 1
+90 p1 left 1
+130 p0 left 0
+130 p1 left 0
+130 p0 right 1
+130 p1 right 1
+150 p0 right 0
+150 p1 right 0
+150 p0 left 1
+150 p1 left 1
+175 p0 left 0
+175 p1 left 0
+175 p0 right 1
+175 p1 right 1
+200 p0 right 0
+200 p1 right 0
+
+272 p2 jump 1
+300 p2 jump 0
+287 p0 jump 1
+287 p1 jump 1
+318 p0 jump 0
+318 p1 jump 0
+340 p0 left 1
+340 p1 left 1
+370 p0 left 0
+370 p1 left 0
+370 p0 right 1
+370 p1 right 1
+400 p0 right 0
+400 p1 right 0
+700 quit

@@ -1,0 +1,39 @@
+# coop 2, level 2
+# Beat 1: p0 and p1 stick into a row, run and SOLTAR at the pit edge: p1
+# flies across onto plate a; trapdoor A opens and p0 (thrown back) drops
+# into the tunnel. p1 drops through the far-side hole into the tunnel too;
+# p0 walks into p1 and the row falls down the chute onto the pillar.
+# Beat 2: on the pillar, SOLTAR: p0 flies left onto plate b (door B), p1
+# flies right, walks through B and down onto plate d (door D); p0 walks
+# through D and both meet at the exit.
+30 p0 right 1
+50 p1 right 1
+195 p0 soltar 1
+195 p1 soltar 1
+209 p0 soltar 0
+209 p1 soltar 0
+201 p0 right 0
+210 p1 right 0
+235 p0 left 1
+282 p0 left 0
+292 p0 right 1
+512 p0 right 0
+300 p1 right 1
+345 p1 right 0
+604 p0 soltar 1
+604 p1 soltar 1
+618 p0 soltar 0
+618 p1 soltar 0
+650 p0 left 1
+685 p0 left 0
+697 p1 right 1
+767 p1 right 0
+787 p1 left 1
+831 p1 left 0
+843 p0 left 1
+888 p0 left 0
+913 p0 right 1
+1012 p0 right 0
+900 p1 left 1
+1060 p1 left 0
+1150 quit

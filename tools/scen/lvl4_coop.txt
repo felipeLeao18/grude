@@ -1,0 +1,121 @@
+# coop 2, level 4: Tunel baixo
+# p0 walks into p1: a row. The row walks the low tunnel to its end: the drop hole there
+# does not take a row (the back one stands on the floor)
+10 p0 right 1
+30 p1 right 1
+
+240 p0 right 0
+240 p1 right 0
+# SOLTAR: p1 drops down the hole at once, p0 walks onto it and follows
+250 p0 soltar 1
+250 p1 soltar 1
+262 p0 soltar 0
+262 p1 soltar 0
+280 p1 right 1
+290 p0 right 1
+
+460 p1 right 0
+473 p0 right 0
+# in the corner under the chimney: p0 hops onto p1. Tower, pushed into the corner. A lone jump does not reach a rung; the
+# tower's top does: the tower jumps (both press) rung by rung
+480 p0 jump 1
+486 p0 right 1
+492 p0 right 0
+512 p0 right 1
+512 p1 right 1
+525 p0 right 0
+525 p1 right 0
+500 p0 jump 0
+
+530 p0 jump 1
+530 p1 jump 1
+552 p0 jump 0
+552 p1 jump 0
+570 p0 jump 1
+570 p1 jump 1
+592 p0 jump 0
+592 p1 jump 0
+610 p0 jump 1
+610 p1 jump 1
+632 p0 jump 0
+632 p1 jump 0
+650 p0 jump 1
+650 p1 jump 1
+672 p0 jump 0
+672 p1 jump 0
+690 p0 jump 1
+690 p1 jump 1
+712 p0 jump 0
+712 p1 jump 0
+730 p0 jump 1
+730 p1 jump 1
+752 p0 jump 0
+752 p1 jump 0
+770 p0 jump 1
+770 p1 jump 1
+792 p0 jump 0
+792 p1 jump 0
+810 p0 jump 1
+810 p1 jump 1
+832 p0 jump 0
+832 p1 jump 0
+
+# at the top a tower does not fit the low tunnel: SOLTAR (p0 bonks the ceiling), p1 walks in
+850 p0 soltar 1
+850 p1 soltar 1
+862 p0 soltar 0
+862 p1 soltar 0
+862 p1 right 1
+900 p0 right 1
+
+# p1 walks to the corner under chimney 2, p0 hops onto it, the tower climbs again
+985 p1 right 0
+1003 p0 right 0
+1010 p0 jump 1
+1016 p0 right 1
+1022 p0 right 0
+1030 p0 jump 0
+1042 p0 right 1
+1042 p1 right 1
+1055 p0 right 0
+1055 p1 right 0
+1060 p0 jump 1
+1060 p1 jump 1
+1082 p0 jump 0
+1082 p1 jump 0
+1100 p0 jump 1
+1100 p1 jump 1
+1122 p0 jump 0
+1122 p1 jump 0
+1140 p0 jump 1
+1140 p1 jump 1
+1162 p0 jump 0
+1162 p1 jump 0
+1180 p0 jump 1
+1180 p1 jump 1
+1202 p0 jump 0
+1202 p1 jump 0
+1220 p0 jump 1
+1220 p1 jump 1
+1242 p0 jump 0
+1242 p1 jump 0
+1260 p0 jump 1
+1260 p1 jump 1
+1282 p0 jump 0
+1282 p1 jump 0
+1300 p0 jump 1
+1300 p1 jump 1
+1322 p0 jump 0
+1322 p1 jump 0
+1340 p0 jump 1
+1340 p1 jump 1
+1362 p0 jump 0
+1362 p1 jump 0
+# top: SOLTAR, p1 into the last tunnel, p0 after it, to the exit
+1400 p0 soltar 1
+1400 p1 soltar 1
+1412 p0 soltar 0
+1412 p1 soltar 0
+1412 p1 right 1
+1450 p0 right 1
+1780 quit

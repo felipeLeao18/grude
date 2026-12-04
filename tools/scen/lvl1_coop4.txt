@@ -1,0 +1,115 @@
+# coop 4, level 1: Torre (plates a and b need two)
+# two towers of two: p1 on p0, p3 on p2
+10 p3 left 1
+10 p3 jump 1
+24 p3 left 0
+30 p3 jump 0
+10 p1 left 1
+10 p1 jump 1
+24 p1 left 0
+30 p1 jump 0
+# tower p2+p3 walks to the wall and pops: p3 flies over, onto the far end of plate a
+50 p2 right 1
+50 p3 right 1
+
+150 p2 right 0
+152 p2 soltar 1
+152 p3 soltar 1
+164 p2 soltar 0
+164 p3 soltar 0
+237 p3 right 0
+# tower p0+p1 comes up behind p2; p2 hops onto it: tower of three at the wall
+160 p0 right 1
+160 p1 right 1
+281 p0 right 0
+281 p1 right 0
+290 p2 jump 1
+298 p2 left 1
+304 p2 left 0
+312 p2 jump 0
+
+340 p0 right 1
+340 p1 right 1
+340 p2 right 1
+360 p0 right 0
+360 p1 right 0
+364 p0 soltar 1
+364 p1 soltar 1
+364 p2 soltar 1
+376 p0 soltar 0
+376 p1 soltar 0
+376 p2 soltar 0
+425 p2 right 0
+428 p2 left 1
+433 p2 left 0
+444 p2 right 1
+450 p2 right 0
+
+# plate a holds (2/2): tower p0+p1 walks through door A
+460 p0 right 1
+460 p1 right 1
+499 p0 right 0
+499 p1 right 0
+# p3 hops onto p2: second tower, ahead
+510 p3 jump 1
+518 p3 left 1
+524 p3 left 0
+532 p3 jump 0
+
+# tower p2+p3 jumps onto the step by the tall wall: SOLTAR, p3 over, onto plate b (1/2)
+560 p2 right 1
+560 p3 right 1
+658 p2 jump 1
+658 p3 jump 1
+678 p2 jump 0
+678 p3 jump 0
+705 p2 right 0
+715 p2 soltar 1
+715 p3 soltar 1
+727 p2 soltar 0
+727 p3 soltar 0
+797 p3 right 0
+# tower p0+p1 comes past the flag; p2 hops off the step and onto it: tower of three
+600 p0 right 1
+600 p1 right 1
+705 p0 right 0
+705 p1 right 0
+805 p2 left 1
+841 p2 left 0
+850 p2 jump 1
+852 p2 left 1
+878 p2 left 0
+870 p2 jump 0
+
+# the tower of three jumps onto the step: SOLTAR, p2 over (2/2 on plate b)
+900 p0 right 1
+900 p1 right 1
+900 p2 right 1
+931 p0 jump 1
+931 p1 jump 1
+931 p2 jump 1
+951 p0 jump 0
+951 p1 jump 0
+951 p2 jump 0
+975 p0 right 0
+975 p1 right 0
+985 p0 soltar 1
+985 p1 soltar 1
+985 p2 soltar 1
+997 p0 soltar 0
+997 p1 soltar 0
+997 p2 soltar 0
+
+1060 p2 right 0
+# door B is open: p0+p1 hop off the step and walk through; everyone to the exit
+1080 p0 left 1
+1080 p1 left 1
+1110 p0 left 0
+1110 p1 left 0
+1120 p0 right 1
+1120 p1 right 1
+1175 p2 right 1
+1175 p3 right 1
+1246 p2 right 0
+1246 p3 right 0
+1500 quit

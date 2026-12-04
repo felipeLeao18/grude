@@ -1,0 +1,45 @@
+# coop 2, level 1: Torre
+# p1 hops onto p0: a tower. Walk to the wall, SOLTAR: p1 flies over it
+10 p1 left 1
+10 p1 jump 1
+24 p1 left 0
+30 p1 jump 0
+40 p0 right 1
+40 p1 right 1
+178 p0 right 0
+180 p0 soltar 1
+180 p1 soltar 1
+192 p0 soltar 0
+192 p1 soltar 0
+# p1 lands beyond the wall and steps on plate a: door A opens for p0
+262 p1 right 0
+275 p0 right 1
+# both walk on to the flag (p1 ahead), p0 hops onto p1: tower again
+300 p1 right 1
+372 p1 right 0
+389 p0 right 0
+395 p0 right 1
+395 p0 jump 1
+415 p0 jump 0
+410 p0 right 0
+
+# the tower jumps onto the step by the tall wall, SOLTAR against it: p0 steers over
+450 p0 right 1
+450 p1 right 1
+470 p0 jump 1
+470 p1 jump 1
+490 p0 jump 0
+490 p1 jump 0
+
+525 p1 right 0
+530 p0 soltar 1
+530 p1 soltar 1
+542 p0 soltar 0
+542 p1 soltar 0
+# p0 lands in the yard and holds plate b: p1 hops off the step, through door B
+612 p0 right 0
+650 p1 left 1
+680 p1 left 0
+690 p1 right 1
+770 p0 right 1
+900 quit

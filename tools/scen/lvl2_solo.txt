@@ -1,0 +1,37 @@
+# solo 2, level 2 (one person, TROCA between characters)
+# Pink walks into cyan, the row runs and pops at the pit edge: cyan flies
+# onto plate a, pink is thrown back and drops through trapdoor A into the
+# tunnel. Cyan drops through the far-side hole into the tunnel too; pink
+# walks into cyan and the row falls down the chute onto the pillar. They
+# pop apart: pink holds plate b, cyan goes through B to plate d, pink goes
+# through D, both meet at the exit.
+30 p0 right 1
+191 p0 soltar 1
+205 p0 soltar 0
+201 p0 right 0
+235 p0 left 1
+282 p0 left 0
+288 p0 troca tap
+294 p0 right 1
+340 p0 right 0
+346 p0 troca tap
+352 p0 right 1
+560 p0 right 0
+604 p0 soltar 1
+618 p0 soltar 0
+650 p0 left 1
+685 p0 left 0
+691 p0 troca tap
+697 p0 right 1
+767 p0 right 0
+787 p0 left 1
+831 p0 left 0
+837 p0 troca tap
+843 p0 left 1
+888 p0 left 0
+913 p0 right 1
+1012 p0 right 0
+1049 p0 troca tap
+1055 p0 left 1
+1190 p0 left 0
+1280 quit

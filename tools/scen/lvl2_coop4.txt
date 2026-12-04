@@ -1,0 +1,78 @@
+# coop 4, level 2 (pit 10 wide, plate a needs 2; pillar 4 wide with a trapdoor)
+# Beat 1: p2+p3 run, jump and pop: p3 flies across onto plate a. p1 runs
+# into p2 and they pop the same way: p2 crosses too and sticks to p3 (2),
+# so trapdoor A opens for p0 and p1. The far pair drops down its shaft, the
+# tunnel pair walks into them and the row of four falls onto the pillar.
+# p0 steps aside in the tunnel so p1 lands beside it, not on top.
+# Beat 2: row pop on the pillar: the left end holds plate b (door B and the
+# pillar trapdoor), the middle two drop onto plate d at the shaft bottom, the
+# right end goes through B onto the other plate d (3 = D opens for the left end).
+30 p2 right 1
+50 p3 right 1
+147 p2 jump 1
+147 p3 jump 1
+167 p2 jump 0
+167 p3 jump 0
+159 p2 soltar 1
+159 p3 soltar 1
+173 p2 soltar 0
+173 p3 soltar 0
+165 p2 right 0
+165 p3 right 0
+206 p3 left 1
+220 p3 left 0
+100 p1 right 1
+230 p2 right 1
+252 p1 jump 1
+252 p2 jump 1
+272 p1 jump 0
+272 p2 jump 0
+262 p1 soltar 1
+262 p2 soltar 1
+276 p1 soltar 0
+276 p2 soltar 0
+268 p1 right 0
+268 p2 right 0
+330 p2 left 1
+370 p2 left 0
+395 p1 left 1
+449 p1 left 0
+200 p0 right 1
+278 p0 right 0
+370 p0 right 1
+404 p0 right 0
+470 p0 right 1
+456 p1 right 1
+470 p2 right 1
+470 p3 right 1
+544 p2 right 0
+544 p3 right 0
+745 p0 right 0
+745 p1 right 0
+425 p0 right 1
+445 p0 right 0
+800 p0 soltar 1
+814 p0 soltar 0
+800 p1 soltar 1
+814 p1 soltar 0
+800 p2 soltar 1
+814 p2 soltar 0
+800 p3 soltar 1
+814 p3 soltar 0
+840 p1 left 1
+885 p1 left 0
+845 p2 right 1
+925 p2 right 0
+965 p2 left 1
+1020 p2 left 0
+1040 p1 left 1
+1085 p1 left 0
+1110 p1 right 1
+1212 p1 right 0
+1225 p0 left 1
+1235 p3 left 1
+1298 p0 left 0
+1330 p3 left 0
+1230 p2 left 1
+1420 p2 left 0
+1550 quit

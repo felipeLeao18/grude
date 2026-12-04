@@ -1,0 +1,23 @@
+# coop 2, level 3: Peso do time
+# p1 hops onto the one-tile plate by door A (1/2); p0 jumps into p1's side and sticks (2/2)
+20 p1 right 1
+130 p1 jump 1
+150 p1 jump 0
+160 p1 right 0
+100 p0 right 1
+225 p0 jump 1
+240 p0 jump 0
+236 p0 right 0
+# door A opens: the row walks through, past the flag, to the edge of the spike pit
+250 p0 right 1
+250 p1 right 1
+
+# the row jumps the pit: p1 lands on the pillar's plate, p0 hangs over the spikes (2/2)
+# door B opens and the row walks through the low door to the exit
+362 p0 jump 1
+362 p1 jump 1
+382 p0 jump 0
+382 p1 jump 0
+482 p0 right 0
+482 p1 right 0
+600 quit

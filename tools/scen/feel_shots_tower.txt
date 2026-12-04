@@ -1,0 +1,38 @@
+# coop 2: the tower story frame by frame for screenshots: pink hops onto
+# cyan (splat + seam), the tower walks, coils, pops, pink lands on the ledge.
+20 p0 jump 1
+20 p0 right 1
+44 p0 right 0
+60 p0 jump 0
+70 p0 right 1
+70 p1 right 1
+48 shot t048
+51 shot t051
+53 shot t053
+55 shot t055
+58 shot t058
+140 shot t140
+225 p0 right 0
+225 p1 right 0
+236 p0 soltar 1
+236 p1 soltar 1
+240 shot t240
+242 p0 right 1
+242 shot t242
+246 p0 soltar 0
+246 p1 soltar 0
+244 shot t244
+246 shot t246
+247 shot t247
+248 shot t248
+250 shot t250
+253 shot t253
+262 shot t262
+270 shot t270
+278 shot t278
+281 shot t281
+283 shot t283
+285 shot t285
+288 shot t288
+300 p0 right 0
+340 quit

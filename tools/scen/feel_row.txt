@@ -1,0 +1,15 @@
+# coop N (3 or 4): p0 walks right, sticking to everyone on the way into one
+# row, then all hold SOLTAR. Compare "força da soltura" and "pousou" with feel_pair.
+10 p0 right 1
+100 p0 right 0
+170 p0 soltar 1
+170 p1 soltar 1
+170 p2 soltar 1
+170 p3 soltar 1
+186 p0 soltar 0
+186 p1 soltar 0
+186 p2 soltar 0
+186 p3 soltar 0
+181 shot 1_fila_estouro
+190 shot 2_fila_arco
+320 quit

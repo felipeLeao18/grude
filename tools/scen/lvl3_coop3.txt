@@ -1,0 +1,25 @@
+# coop 3, level 3: Peso do time (plates need all three)
+# p2 hops onto the one-tile plate; p1, then p0, jump into the side of the row: 3/3
+10 p2 right 1
+100 p2 jump 1
+120 p2 jump 0
+130 p2 right 0
+40 p1 right 1
+180 p1 jump 1
+195 p1 jump 0
+190 p1 right 0
+60 p0 right 1
+240 p0 jump 1
+255 p0 jump 0
+# door A opens: the row walks through, past the flag, and jumps the pit at the edge
+270 p0 right 1
+270 p1 right 1
+270 p2 right 1
+
+328 p0 jump 1
+328 p1 jump 1
+328 p2 jump 1
+348 p0 jump 0
+348 p1 jump 0
+348 p2 jump 0
+700 quit

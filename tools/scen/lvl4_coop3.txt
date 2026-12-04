@@ -1,0 +1,196 @@
+# coop 3, level 4: Tunel baixo (spike holes two wide: only a row of three bridges them)
+# p2 walks ahead and waits; p1 and p0 walk into it: a row of three
+10 p2 right 1
+25 p2 right 0
+10 p1 right 1
+40 p1 right 0
+10 p0 right 1
+55 p0 right 0
+# the row walks the low tunnel to its end (the front over the drop hole)
+70 p0 right 1
+70 p1 right 1
+70 p2 right 1
+
+255 p0 right 0
+255 p1 right 0
+255 p2 right 0
+# a row does not fall into the drop hole: SOLTAR; p2 drops, then p1, then p0
+270 p0 soltar 1
+270 p1 soltar 1
+270 p2 soltar 1
+282 p0 soltar 0
+282 p1 soltar 0
+282 p2 soltar 0
+# in the lower tunnel p2 walks up to the first spike hole and waits; the others join it
+290 p2 right 1
+320 p1 right 1
+340 p0 right 1
+
+332 p2 right 0
+366 p1 right 0
+400 p0 right 0
+# the row of three walks over the spike holes into the corner under the chimney
+410 p0 right 1
+410 p1 right 1
+410 p2 right 1
+
+575 p0 right 0
+575 p1 right 0
+# in the corner the row becomes a tower: SOLTAR, p1 hops onto p2, p0 onto p1
+590 p0 soltar 1
+590 p1 soltar 1
+590 p2 soltar 1
+602 p0 soltar 0
+602 p1 soltar 0
+602 p2 soltar 0
+630 p1 jump 1
+636 p1 right 1
+644 p1 right 0
+652 p1 jump 0
+
+680 p0 right 1
+700 p0 right 0
+710 p0 jump 1
+712 p0 right 1
+728 p0 right 0
+735 p0 jump 0
+
+# the 3-tower climbs the chimney rung by rung (all press)
+760 p0 jump 1
+760 p1 jump 1
+760 p2 jump 1
+782 p0 jump 0
+782 p1 jump 0
+782 p2 jump 0
+800 p0 jump 1
+800 p1 jump 1
+800 p2 jump 1
+822 p0 jump 0
+822 p1 jump 0
+822 p2 jump 0
+840 p0 jump 1
+840 p1 jump 1
+840 p2 jump 1
+862 p0 jump 0
+862 p1 jump 0
+862 p2 jump 0
+880 p0 jump 1
+880 p1 jump 1
+880 p2 jump 1
+902 p0 jump 0
+902 p1 jump 0
+902 p2 jump 0
+920 p0 jump 1
+920 p1 jump 1
+920 p2 jump 1
+942 p0 jump 0
+942 p1 jump 0
+942 p2 jump 0
+960 p0 jump 1
+960 p1 jump 1
+960 p2 jump 1
+982 p0 jump 0
+982 p1 jump 0
+982 p2 jump 0
+
+# at the top: SOLTAR; the bottom one walks into the tunnel, the others follow
+1000 p0 soltar 1
+1000 p1 soltar 1
+1000 p2 soltar 1
+1012 p0 soltar 0
+1012 p1 soltar 0
+1012 p2 soltar 0
+1012 p2 right 1
+1130 p2 right 0
+# the two that fell back stuck as a tower: SOLTAR again, then walk in one by one
+1045 p0 soltar 1
+1045 p1 soltar 1
+1057 p0 soltar 0
+1057 p1 soltar 0
+1065 p0 right 1
+1095 p1 right 1
+
+1165 p0 right 0
+1195 p1 right 0
+# under chimney 2 the row becomes a tower again
+1220 p0 soltar 1
+1220 p1 soltar 1
+1220 p2 soltar 1
+1232 p0 soltar 0
+1232 p1 soltar 0
+1232 p2 soltar 0
+
+1270 p0 jump 1
+1276 p0 right 1
+1284 p0 right 0
+1292 p0 jump 0
+1320 p1 jump 1
+1322 p1 right 1
+1342 p1 right 0
+1345 p1 jump 0
+
+# pushed into the corner, the tower climbs chimney 2
+1390 p0 right 1
+1390 p1 right 1
+1390 p2 right 1
+1420 p0 right 0
+1420 p1 right 0
+1420 p2 right 0
+1430 p0 jump 1
+1430 p1 jump 1
+1430 p2 jump 1
+1452 p0 jump 0
+1452 p1 jump 0
+1452 p2 jump 0
+1470 p0 jump 1
+1470 p1 jump 1
+1470 p2 jump 1
+1492 p0 jump 0
+1492 p1 jump 0
+1492 p2 jump 0
+1510 p0 jump 1
+1510 p1 jump 1
+1510 p2 jump 1
+1532 p0 jump 0
+1532 p1 jump 0
+1532 p2 jump 0
+1550 p0 jump 1
+1550 p1 jump 1
+1550 p2 jump 1
+1572 p0 jump 0
+1572 p1 jump 0
+1572 p2 jump 0
+1590 p0 jump 1
+1590 p1 jump 1
+1590 p2 jump 1
+1612 p0 jump 0
+1612 p1 jump 0
+1612 p2 jump 0
+1630 p0 jump 1
+1630 p1 jump 1
+1630 p2 jump 1
+1652 p0 jump 0
+1652 p1 jump 0
+1652 p2 jump 0
+# at the top: SOLTAR; p2 walks into the last tunnel and waits before the spike hole
+1680 p0 soltar 1
+1680 p1 soltar 1
+1680 p2 soltar 1
+1692 p0 soltar 0
+1692 p1 soltar 0
+1692 p2 soltar 0
+1692 p2 right 1
+1725 p0 soltar 1
+1725 p1 soltar 1
+1737 p0 soltar 0
+1737 p1 soltar 0
+1732 p2 right 0
+1772 p1 right 0
+1815 p0 right 0
+# the row of three walks over the spike hole to the exit
+1830 p0 right 1
+1830 p1 right 1
+1830 p2 right 1
+1737 p1 right 1
+1775 p0 right 1
+2300 quit

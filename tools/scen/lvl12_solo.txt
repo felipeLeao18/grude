@@ -1,0 +1,22 @@
+# solo 2, fase 12
+20 p0 jump 1
+20 p0 right 1
+34 p0 right 0
+50 p0 jump 0
+80 p0 right 1
+326 p0 right 0
+345 p0 soltar 1
+357 p0 soltar 0
+361 p0 right 1
+510 p0 right 0
+520 p0 troca tap
+535 p0 right 1
+620 p0 right 0
+690 p0 jump 1
+686 p0 right 1
+714 p0 right 0
+720 p0 jump 0
+760 p0 right 1
+820 p0 jump 1
+880 p0 jump 0
+1300 quit

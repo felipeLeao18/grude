@@ -1,0 +1,83 @@
+# coop 3, level 5: Hora certa
+# three-tower at the wall: jump and pop on the rise, the top flies over
+10 p1 left 1
+10 p1 jump 1
+24 p1 left 0
+30 p1 jump 0
+45 p2 left 1
+45 p2 jump 1
+62 p2 left 0
+70 p2 jump 0
+90 p0 right 1
+90 p1 right 1
+90 p2 right 1
+180 p0 jump 1
+180 p1 jump 1
+180 p2 jump 1
+183 p0 soltar 1
+183 p1 soltar 1
+183 p2 soltar 1
+195 p0 soltar 0
+195 p1 soltar 0
+195 p2 soltar 0
+200 p0 right 0
+200 p2 right 0
+240 p0 jump 0
+240 p1 jump 0
+240 p2 jump 0
+268 p1 right 0
+# p1 holds plate a: the trapdoor drops p0 and p2, who climb back up glued
+300 p0 right 1
+300 p2 right 1
+400 p0 jump 1
+400 p2 jump 1
+416 p0 jump 0
+416 p2 jump 0
+440 p0 jump 1
+440 p2 jump 1
+460 p0 jump 0
+460 p2 jump 0
+470 p0 jump 1
+470 p2 jump 1
+486 p0 jump 0
+486 p2 jump 0
+# first pair (p0 behind, p2 in front) runs, jumps at the edge, pops rising
+634 p0 jump 1
+634 p2 jump 1
+637 p0 soltar 1
+637 p2 soltar 1
+649 p0 soltar 0
+649 p2 soltar 0
+644 p0 right 0
+684 p0 jump 0
+684 p2 jump 0
+# p2 lands on plate d; p0 came back. p1 follows to pair up with p0
+520 p1 right 1
+640 p1 right 0
+679 p2 right 0
+714 p1 right 1
+744 p0 right 1
+# second pair (p1 behind, p0 in front): the same move
+785 p0 jump 1
+785 p1 jump 1
+788 p0 soltar 1
+788 p1 soltar 1
+800 p0 soltar 0
+800 p1 soltar 0
+795 p1 right 0
+829 p0 right 0
+839 p0 jump 0
+839 p1 jump 0
+# two on plate d: trapdoor D drops p1 into the corridor
+854 p1 left 1
+914 p1 left 0
+924 p1 right 1
+1144 p1 jump 1
+1160 p1 jump 0
+1174 p1 jump 1
+1190 p1 jump 0
+1204 p1 jump 1
+1220 p1 jump 0
+974 p0 right 1
+974 p2 right 1
+1340 quit

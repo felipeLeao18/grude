@@ -1,0 +1,3 @@
+# idle: spawn check for 3-4 players
+60 shot idle
+150 quit

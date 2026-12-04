@@ -1,0 +1,31 @@
+# solo 2, level 1: same puzzle as feel_puzzle, one person swapping with TROCA.
+# cyan alone falls short of the ledge; pink hops on cyan, the tower pops pink
+# onto the plate, the gate opens, cyan walks through, then pink follows.
+12 p0 troca tap
+16 p0 right 1
+118 p0 jump 1
+140 shot 01_sozinho_nao_alcanca
+150 p0 jump 0
+150 p0 right 0
+160 p0 troca tap
+170 p0 right 1
+292 p0 jump 1
+340 p0 jump 0
+340 p0 right 0
+360 p0 soltar 1
+366 shot 03_torre_carrega
+372 p0 soltar 0
+368 p0 right 1
+375 shot 04_estouro
+404 shot 06_voo
+410 shot 07_pouso
+424 p0 right 0
+440 p0 troca tap
+446 p0 right 1
+480 shot 09_portao
+540 p0 right 0
+548 p0 troca tap
+556 p0 right 1
+640 shot 11_saida
+700 shot 12_venceu
+760 quit

@@ -1,0 +1,18 @@
+# p0 jumps onto p1 -> tower; both jump; pop at apex
+20 p0 jump 1
+20 p0 right 1
+44 p0 right 0
+60 p0 jump 0
+90 shot a_tower
+100 p0 jump 1
+100 p1 jump 1
+112 p0 soltar 1
+112 p1 soltar 1
+118 shot b_pop
+125 p0 soltar 0
+125 p1 soltar 0
+125 p0 jump 0
+125 p1 jump 0
+126 p0 right 1
+200 shot c_after
+240 quit

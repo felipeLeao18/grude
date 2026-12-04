@@ -1,0 +1,60 @@
+# solo 3, level 2 (one person, TROCA between three characters)
+# Cyan runs into yellow, jumps and pops at the pit: yellow flies onto plate a.
+# Pink runs into cyan and they pop the same way: cyan sticks to yellow on the
+# plate (2) and trapdoor A opens for pink, who walks the tunnel. The far pair
+# drops down its shaft, pink joins them and the row falls onto the pillar.
+# Row pop: the left end holds plate b, the middle drops through the pillar
+# trapdoor, the right end goes through B onto plate d, then the left end
+# goes through D. Everyone walks into the exit.
+10 p0 troca tap
+16 p0 right 1
+158 p0 jump 1
+178 p0 jump 0
+170 p0 soltar 1
+184 p0 soltar 0
+176 p0 right 0
+220 p0 troca tap
+226 p0 left 1
+246 p0 left 0
+252 p0 troca tap
+258 p0 right 1
+416 p0 jump 1
+436 p0 jump 0
+428 p0 soltar 1
+442 p0 soltar 0
+434 p0 right 0
+486 p0 troca tap
+492 p0 left 1
+532 p0 left 0
+532 p0 troca tap
+538 p0 troca tap
+544 p0 left 1
+590 p0 left 0
+600 p0 right 1
+785 p0 right 0
+790 p0 troca tap
+796 p0 right 1
+875 p0 right 0
+880 p0 troca tap
+886 p0 troca tap
+892 p0 right 1
+960 p0 right 0
+995 p0 soltar 1
+1009 p0 soltar 0
+1035 p0 left 1
+1080 p0 left 0
+1086 p0 troca tap
+1092 p0 right 1
+1172 p0 right 0
+1200 p0 left 1
+1242 p0 left 0
+1248 p0 troca tap
+1254 p0 troca tap
+1260 p0 left 1
+1305 p0 left 0
+1340 p0 right 1
+1440 p0 right 0
+1446 p0 troca tap
+1452 p0 left 1
+1632 p0 left 0
+1760 quit

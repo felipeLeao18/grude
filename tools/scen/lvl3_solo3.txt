@@ -1,0 +1,25 @@
+# solo 3, level 3: Peso do time (one person, TROCA between the three)
+# char 2 hops onto the one-tile plate; char 1, then char 0, jump into the row's side
+15 p0 troca tap
+20 p0 troca tap
+25 p0 right 1
+110 p0 jump 1
+130 p0 jump 0
+140 p0 right 0
+150 p0 troca tap
+155 p0 troca tap
+160 p0 right 1
+262 p0 jump 1
+277 p0 jump 0
+272 p0 right 0
+285 p0 troca tap
+290 p0 troca tap
+295 p0 right 1
+400 p0 jump 1
+415 p0 jump 0
+# 3/3: char 0 drives the row through door A and jumps the pit at the edge
+
+534 p0 jump 1
+554 p0 jump 0
+680 p0 right 0
+800 quit

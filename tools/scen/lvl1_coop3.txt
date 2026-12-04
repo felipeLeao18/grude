@@ -1,0 +1,89 @@
+# coop 3, level 1: Torre (plate a needs two)
+# p1 hops onto p0, p2 onto p1: a tower of three walks to the wall
+10 p1 left 1
+10 p1 jump 1
+24 p1 left 0
+30 p1 jump 0
+50 p2 left 1
+66 p2 jump 1
+92 p2 left 0
+100 p2 jump 0
+110 p0 right 1
+110 p1 right 1
+110 p2 right 1
+# at the wall: SOLTAR, p2 flies from the top and steers over
+258 p0 right 0
+258 p1 right 0
+262 p0 soltar 1
+262 p1 soltar 1
+262 p2 soltar 1
+274 p0 soltar 0
+274 p1 soltar 0
+274 p2 soltar 0
+
+# p2 walks onto the far end of plate a (1/2); p1 is back on p0
+342 p2 right 0
+# the tower of two pops at the wall: p1 over too, onto the near end (2/2)
+350 p0 right 1
+350 p1 right 1
+372 p0 right 0
+450 p1 right 0
+380 p0 soltar 1
+380 p1 soltar 1
+392 p0 soltar 0
+392 p1 soltar 0
+
+# door A is open: p2 hops back onto p1, p0 walks through and follows
+480 p2 left 1
+480 p2 jump 1
+486 p2 left 0
+500 p2 jump 0
+510 p0 right 1
+625 p0 right 0
+# the tower p1+p2 jumps onto the step by the tall wall: SOLTAR, p2 steers over
+520 p1 right 1
+520 p2 right 1
+643 p1 jump 1
+643 p2 jump 1
+663 p1 jump 0
+663 p2 jump 0
+
+690 p1 right 0
+700 p1 soltar 1
+700 p2 soltar 1
+712 p1 soltar 0
+712 p2 soltar 0
+# p2 holds plate b (1/2). p1 hops off the step, p0 hops onto p1
+782 p2 right 0
+790 p1 left 1
+826 p1 left 0
+830 p0 right 1
+
+880 p0 right 0
+886 p0 right 1
+886 p0 jump 1
+906 p0 jump 0
+901 p0 right 0
+
+# the new tower jumps onto the step, SOLTAR at the wall: p0 over, onto plate b (2/2)
+940 p0 jump 1
+940 p1 jump 1
+952 p0 right 1
+952 p1 right 1
+962 p0 jump 0
+962 p1 jump 0
+992 p1 right 0
+1000 p0 soltar 1
+1000 p1 soltar 1
+1012 p0 soltar 0
+1012 p1 soltar 0
+# door B opens: p1 hops off the step and walks through; everyone to the exit
+1078 p0 right 0
+1090 p1 left 1
+1120 p1 left 0
+1130 p1 right 1
+1190 p0 right 1
+1190 p2 right 1
+1255 p2 right 0
+1255 p0 right 0
+1400 quit

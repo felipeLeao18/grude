@@ -1,0 +1,33 @@
+# solo 4, level 3: Peso do time (one person, TROCA between the four)
+# char 3 hops onto the one-tile plate; char 2, 1, then 0 jump into the row's side
+15 p0 troca tap
+20 p0 troca tap
+25 p0 troca tap
+30 p0 right 1
+95 p0 jump 1
+115 p0 jump 0
+125 p0 right 0
+# char 2 walks up and jumps into char 3's side
+130 p0 troca tap
+135 p0 troca tap
+140 p0 troca tap
+145 p0 right 1
+
+240 p0 jump 1
+255 p0 jump 0
+250 p0 right 0
+# char 1, then char 0, the same
+260 p0 troca tap
+265 p0 troca tap
+270 p0 troca tap
+275 p0 right 1
+360 p0 jump 1
+375 p0 jump 0
+385 p0 right 0
+390 p0 troca tap
+395 p0 troca tap
+400 p0 troca tap
+405 p0 right 1
+497 p0 jump 1
+512 p0 jump 0
+1000 quit

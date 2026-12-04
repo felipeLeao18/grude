@@ -1,0 +1,71 @@
+# solo 3, level 1: Torre (one person, TROCA between the three; plates need two)
+# char 1 hops onto char 0, char 2 onto char 1: a tower of three
+15 p0 troca tap
+20 p0 left 1
+20 p0 jump 1
+34 p0 left 0
+40 p0 jump 0
+45 p0 troca tap
+50 p0 left 1
+66 p0 jump 1
+92 p0 left 0
+100 p0 jump 0
+# char 2 drives the tower to the wall: SOLTAR, steer over, onto the far end of plate a
+110 p0 right 1
+265 p0 soltar 1
+277 p0 soltar 0
+345 p0 right 0
+# char 1 (back on char 0) drives that tower to the wall: SOLTAR, steer over (2/2)
+350 p0 troca tap
+355 p0 troca tap
+360 p0 right 1
+
+380 p0 soltar 1
+392 p0 soltar 0
+450 p0 right 0
+# char 0 walks through door A; char 2 hops onto char 1
+460 p0 troca tap
+465 p0 troca tap
+470 p0 right 1
+505 p0 right 0
+515 p0 troca tap
+520 p0 troca tap
+530 p0 left 1
+530 p0 jump 1
+536 p0 left 0
+550 p0 jump 0
+# char 2 drives the tower onto the step: SOLTAR, steer over, onto plate b (1/2)
+570 p0 right 1
+693 p0 jump 1
+713 p0 jump 0
+
+750 p0 soltar 1
+762 p0 soltar 0
+832 p0 right 0
+# char 0 walks past the flag; char 1 hops off the step; char 0 hops onto char 1
+840 p0 troca tap
+845 p0 right 1
+945 p0 right 0
+950 p0 troca tap
+955 p0 left 1
+991 p0 left 0
+1000 p0 troca tap
+1005 p0 troca tap
+1010 p0 right 1
+1010 p0 jump 1
+1025 p0 right 0
+1030 p0 jump 0
+
+# char 0 drives the new tower onto the step: SOLTAR, steer over (2/2 on plate b)
+1064 p0 jump 1
+1076 p0 right 1
+1086 p0 jump 0
+1124 p0 soltar 1
+1136 p0 soltar 0
+1202 p0 right 0
+# char 1 hops off the step and walks through door B, picking the others up on the way
+1210 p0 troca tap
+1215 p0 left 1
+1245 p0 left 0
+1255 p0 right 1
+1600 quit

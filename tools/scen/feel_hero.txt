@@ -1,0 +1,41 @@
+# coop 2, level 1: the real problem. The plate sits on a 3-high ledge, too
+# high for one jump. Cyan tries alone and falls short. Pink stacks on cyan;
+# cyan holds SOLTAR first and the dotted aim arc shows where pink will fly,
+# bending onto the ledge as pink holds right. Pink holds too: the pop throws
+# pink along that arc onto the plate, the gate opens, cyan walks under.
+10 p1 right 1
+100 p0 right 1
+118 p1 jump 1
+132 shot h132
+140 shot h140
+150 p1 jump 0
+150 p1 right 0
+226 p0 jump 1
+280 p0 jump 0
+280 p0 right 0
+292 p1 soltar 1
+300 p0 right 1
+304 shot h304
+312 shot h312
+318 p0 soltar 1
+322 shot h322
+326 shot h326
+330 p0 soltar 0
+330 p1 soltar 0
+330 shot h330
+334 shot h334
+338 shot h338
+342 shot h342
+346 shot h346
+350 shot h350
+356 shot h356
+362 shot h362
+368 shot h368
+382 p0 right 0
+386 shot h386
+390 p1 right 1
+420 shot h420
+500 p0 right 1
+540 p1 right 0
+660 shot h660
+720 quit

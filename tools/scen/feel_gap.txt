@@ -1,0 +1,18 @@
+# needs a level with a 4-tile pit at cols 10-13 and spawns at cols 4 and 7 (test copy only)
+# pair at a gap edge (cols 10-13 are a 4-tile pit): cyan walks to the edge,
+# pink catches up and sticks, both pop: cyan must land past the pit.
+10 p1 right 1
+28 p1 right 0
+10 p0 right 1
+51 p0 right 0
+90 p0 soltar 1
+90 p1 soltar 1
+96 shot gap1
+104 p0 soltar 0
+104 p1 soltar 0
+98 p1 right 1
+102 shot gap2
+110 shot gap3
+120 shot gap4
+140 p1 right 0
+170 quit

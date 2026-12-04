@@ -1,0 +1,10 @@
+# coop 2: stuck side by side, p0 pulls right and p1 pulls left: the clump strains in place.
+10 p0 right 1
+40 p0 right 0
+60 p0 right 1
+60 p1 left 1
+100 shot 1_cabo
+150 p0 right 0
+150 p1 left 0
+160 shot 2_cabo_fim
+170 quit

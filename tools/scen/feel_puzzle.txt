@@ -1,0 +1,33 @@
+# coop 2, level 1: the ledge with the plate is too high for one jump. Alone,
+# cyan (p1) falls short; stuck as a tower, the pop throws pink (p0) onto the
+# plate, the gate opens and cyan walks through it to the exit.
+10 p1 right 1
+100 p0 right 1
+118 p1 jump 1
+140 shot 01_sozinho_nao_alcanca
+150 p1 jump 0
+150 p1 right 0
+226 p0 jump 1
+280 p0 jump 0
+280 p0 right 0
+296 p1 soltar 1
+312 shot 02_esperando
+318 p0 soltar 1
+324 shot 03_torre_carrega
+330 p0 soltar 0
+330 p1 soltar 0
+326 p0 right 1
+333 shot 04_estouro
+345 shot 05_voo
+362 shot 06_voo
+366 shot 07_pouso
+382 p0 right 0
+386 shot 08_placa
+390 p1 right 1
+420 shot 09_portao
+440 shot 10_portao
+500 p0 right 1
+540 p1 right 0
+560 shot 11_saida
+660 shot 12_venceu
+720 quit

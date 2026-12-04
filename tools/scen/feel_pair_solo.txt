@@ -1,0 +1,10 @@
+# sideways in an arc. The log line "pousou" gives the distance in tiles.
+10 p0 right 1
+100 p0 right 0
+120 p0 soltar 1
+124 shot 1_par_carrega
+134 p0 soltar 0
+131 shot 2_par_estouro
+139 shot 3_par_arco
+150 shot 4_par_arco
+260 quit

@@ -1,0 +1,20 @@
+# solo 2: tower at the 3-high ledge. p0 hops onto p1, the tower walks to the
+# wall, both hold SOLTAR: the top is thrown up and steers onto the ledge.
+20 p0 jump 1
+20 p0 right 1
+44 p0 right 0
+60 p0 jump 0
+70 p0 right 1
+110 shot 1_torre
+225 p0 right 0
+236 p0 soltar 1
+242 shot 2_carrega
+242 p0 right 1
+246 p0 soltar 0
+248 shot 3_estouro
+256 shot 4_voo
+268 shot 5_voo
+284 shot 6_pouso
+300 p0 right 0
+340 shot 7_placa
+380 quit

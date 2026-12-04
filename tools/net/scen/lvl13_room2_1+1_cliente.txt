@@ -1,0 +1,19 @@
+# gerado por tools/net/run_online.py de tools/scen/lvl13_coop.txt (anfitrião p0..p0, cliente o resto)
+10 p0 right 1
+200 p0 right 0
+400 p0 right 1
+505 p0 right 0
+505 p0 left 0
+540 p0 right 1
+565 p0 right 0
+580 p0 soltar 1
+592 p0 soltar 0
+700 p0 right 1
+712 p0 jump 1
+730 p0 right 0
+740 p0 jump 0
+880 p0 right 1
+924 p0 right 0
+1130 p0 left 1
+1178 p0 left 0
+1600 quit

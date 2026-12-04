@@ -1,0 +1,26 @@
+# coop 2, fase 14 'Lastro': o time desce grudado e solta caindo para parar no ar sobre os espinhos; sobe a coluna sozinho, regruda no alto e cai grudado no poço dividido: solta caindo para metade parar no vento e metade cair na placa b; quem flutua passa B e pisa em d, quem caiu sai pelo alçapão D
+10 p0 right 1
+240 p0 right 0
+262 p0 soltar 1
+262 p1 soltar 1
+277 p0 soltar 0
+277 p1 soltar 0
+277 p0 left 1
+277 p1 right 1
+310 p0 left 0
+350 p0 right 1
+560 p0 right 0
+572 p1 right 0
+585 p0 right 0
+665 p0 right 1
+727 p0 right 0
+744 p0 soltar 1
+744 p1 soltar 1
+759 p0 soltar 0
+759 p1 soltar 0
+850 p1 right 1
+876 p1 right 0
+900 p0 right 1
+1150 p0 right 0
+1160 p1 right 1
+1275 quit

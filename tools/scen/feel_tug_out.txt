@@ -1,0 +1,11 @@
+# coop 2: stuck side by side, then pink (left) pulls left and cyan (right)
+# pulls right: a real tug of war, the clump strains in place, the seam thins.
+10 p0 right 1
+40 p0 right 0
+60 p0 left 1
+60 p1 right 1
+100 shot 1_cabo
+150 p0 left 0
+150 p1 right 0
+160 shot 2_cabo_fim
+170 quit

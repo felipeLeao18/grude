@@ -1,0 +1,27 @@
+# solo 2, fase 6 'Bate e volta': mesmo plano do coop, trocando (TROCA) entre os dois
+20 p0 right 1
+254 p0 soltar 1
+262 p0 soltar 0
+262 p0 right 0
+300 p0 left 1
+372 p0 left 0
+400 p0 right 1
+600 p0 right 0
+605 p0 troca tap
+610 p0 right 1
+787 p0 right 0
+830 p0 right 1
+848 p0 right 0
+855 p0 troca tap
+860 p0 right 1
+1140 p0 right 0
+1190 p0 soltar 1
+1198 p0 soltar 0
+1220 p0 troca tap
+1240 p0 right 1
+1300 p0 right 0
+1330 p0 left 1
+1600 p0 left 0
+1605 p0 troca tap
+1610 p0 left 1
+1800 quit

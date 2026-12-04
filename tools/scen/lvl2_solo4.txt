@@ -1,0 +1,66 @@
+# solo 4, level 2 (one person, TROCA between four characters)
+# Yellow runs into green, jumps and pops at the pit: green flies onto plate
+# a. Cyan runs into yellow and they pop the same way: yellow sticks to green
+# on the plate (2) and trapdoor A opens. Pink and cyan drop into the tunnel
+# and pair up, the far pair drops down its shaft, the tunnel pair walks into
+# it and the row of four falls onto the pillar. Row pop: the left end holds
+# plate b (door B and the pillar trapdoor), the middle two drop, the right
+# end goes through B onto plate d, then the left end goes through D.
+10 p0 troca tap
+16 p0 troca tap
+22 p0 right 1
+140 p0 jump 1
+160 p0 jump 0
+152 p0 soltar 1
+166 p0 soltar 0
+158 p0 right 0
+200 p0 troca tap
+206 p0 troca tap
+212 p0 troca tap
+218 p0 right 1
+342 p0 jump 1
+362 p0 jump 0
+354 p0 soltar 1
+368 p0 soltar 0
+360 p0 right 0
+400 p0 troca tap
+406 p0 troca tap
+412 p0 troca tap
+418 p0 right 1
+540 p0 right 0
+546 p0 troca tap
+552 p0 left 1
+580 p0 left 0
+600 p0 right 1
+790 p0 right 0
+796 p0 troca tap
+802 p0 right 1
+880 p0 right 0
+886 p0 troca tap
+892 p0 troca tap
+898 p0 right 1
+985 p0 right 0
+1005 p0 soltar 1
+1019 p0 soltar 0
+1040 p0 troca tap
+1046 p0 left 1
+1091 p0 left 0
+1097 p0 troca tap
+1103 p0 troca tap
+1109 p0 right 1
+1189 p0 right 0
+1229 p0 left 1
+1271 p0 left 0
+1277 p0 troca tap
+1283 p0 troca tap
+1289 p0 left 1
+1334 p0 left 0
+1369 p0 right 1
+1471 p0 right 0
+1477 p0 troca tap
+1483 p0 left 1
+1580 p0 left 0
+1586 p0 troca tap
+1592 p0 left 1
+1806 p0 left 0
+1880 quit
